@@ -1,0 +1,5 @@
+Model,Best params,CV RMSE,Test MAE,Test RMSE,Test R²,Search time (s)
+Ridge,{'alpha': 100},88.2463,68.5859,87.5929,0.3449,2.7307
+Decision Tree,"{'max_depth': 4, 'min_samples_leaf': 100}",88.3472,68.7025,87.7414,0.3427,11.9325
+Random Forest,"{'n_estimators': 200, 'min_samples_leaf': 20, 'max_features': 0.5, 'max_depth': 8}",88.3107,68.736,87.7256,0.3429,54.7515
+XGBoost,"{'subsample': 1.0, 'n_estimators': 200, 'min_child_weight': 20, 'max_depth': 2, 'learning_rate': 0.03, 'colsample_bytree': 0.7}",88.2467,68.6394,87.6047,0.3447,40.5032

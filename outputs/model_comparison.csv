@@ -1,0 +1,5 @@
+Model,Train Time (s),Accuracy,Precision,Recall,F1,ROC-AUC,Advantages,Limitations
+Logistic Regression,0.2293,0.7063,0.7037,0.6972,0.7004,0.7852,Fastest to train; interpretable coefficients; balanced precision/recall; best ROC-AUC,Linear boundary only; needs scaled inputs; cannot capture feature interactions
+Decision Tree,0.2984,0.72,0.6779,0.8221,0.7431,0.7817,Very fast; easy to explain as rules; no scaling needed; top accuracy,Predicts High for ~60% of rows (over-predicts); unstable to small data changes; depth must be limited
+Random Forest,2.5311,0.7175,0.6567,0.8936,0.757,0.7782,Handles non-linear effects; robust to noise; highest recall and F1,Slowest to train; predicts High for ~67% of rows; lowest precision; harder to interpret
+XGBoost,1.2414,0.7199,0.6763,0.8275,0.7443,0.7821,Strong general-purpose accuracy; efficient boosting; no scaling needed,Many hyperparameters to tune; over-predicts High (~60%); no gain over simpler models here

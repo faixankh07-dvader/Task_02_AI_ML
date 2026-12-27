@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset (download from Kaggle; check the dataset licence before committing it)
+dataset/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
